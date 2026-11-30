@@ -1,0 +1,59 @@
+{
+    "Peliculas":{
+        "100":[
+            {
+                "pregunta":"¿Cuál es la película más taquillera de todos los tiempos?",
+                "opciones":["A. Avatar", "B. Avengers: Endgame", "C. Titanic", "D. Star Wars: The Force Awakens"],
+                "respuesta":"A. Avatar"
+            }
+        ],
+        "200":[
+            {
+                "pregunta":"¿Quién dirigió la película 'Inception'?",
+                "opciones":["A. Steven Spielberg", "B. Christopher Nolan", "C. James Cameron", "D. Quentin Tarantino"],
+                "respuesta":"B. Christopher Nolan"
+            }
+        ],
+        "300":[],
+        "400":[]
+    },
+    "Videojuegos":{
+        "100":[
+            {
+                "pregunta":"¿Cuál es el videojuego más vendido de todos los tiempos?",
+                "opciones":["A. Minecraft", "B. Tetris", "C. Grand Theft Auto V", "D. Wii Sports"],
+                "respuesta":"A. Minecraft"
+            }
+        ],
+        "200":[],
+        "300":[]
+    },
+    "Cultura":{
+        "100":[],
+        "200":[],
+        "300":[],
+        "400":[],
+        "500":[]
+    },
+    "Dibujos animados":{
+        "100":[],
+        "200":[],
+        "300":[],
+        "400":[],
+        "500":[]
+    },
+    "Universidad":{
+        "100":[],
+        "200":[],
+        "300":[],
+        "400":[],
+        "500":[]
+    },
+    "Historia":{
+        "100":[],
+        "200":[],
+        "300":[],
+        "400":[],
+        "500":[]
+    }
+}
