@@ -14,8 +14,20 @@
                 "respuesta":"B. Christopher Nolan"
             }
         ],
-        "300":[],
-        "400":[]
+        "300":[
+            {
+                "pregunta":"¿En qué año se estrenó la primera película de 'Toy Story'?",
+                "opciones":["A. 1991", "B. 1993", "C. 1995", "D. 1997"],
+                "respuesta":"C. 1995"
+            }
+        ],
+        "400":[
+            {
+                "pregunta":"¿Qué película ganó el Óscar a Mejor Película en la ceremonia de 2020?",
+                "opciones":["A. Parasite", "B. 1917", "C. Joker", "D. Once Upon a Time in Hollywood"],
+                "respuesta":"A. Parasite"
+            }
+        ]
     },
     "Videojuegos":{
         "100":[
@@ -25,8 +37,20 @@
                 "respuesta":"A. Minecraft"
             }
         ],
-        "200":[],
-        "300":[]
+        "200":[
+            {
+                "pregunta":"¿Cómo se llama la princesa que Mario rescata habitualmente en sus juegos?",
+                "opciones":["A. Zelda", "B. Daisy", "C. Samus", "D. Peach"],
+                "respuesta":"D. Peach"
+            }
+        ],
+        "300":[
+            {
+                "pregunta":"¿Qué estudio desarrolló 'The Witcher 3: Wild Hunt'?",
+                "opciones":["A. CD Projekt Red", "B. Bethesda", "C. BioWare", "D. Ubisoft"],
+                "respuesta":"A. CD Projekt Red"
+            }
+        ]
     },
     "Cultura":{
         "100":[],
