@@ -61,25 +61,20 @@ def seleccionar_categorias(datos_preguntas):
     print("\nCategorias disponibles:\n")
     for i, categoria in enumerate(categorias_disponibles, start=1):
         print(f"{i}. {categoria}")
-
-    print("\nEscribe los números de 5 categorías distintas, separados por comas (por ejemplo: 1,3,5):")
-
-    while True:
-        entrada = input("\nTu selección: ").strip()
-        try:
-            indices = [int(n) - 1 for n in entrada.split(",")]
-        except ValueError:
-            print("Solo se permiten números separados por comas.")
-            continue
-
-        if len(set(indices)) != 5:
-            print("Debes elegir exactamente 5 categorías distintas.")
-        elif any(i < 0 or i >= len(categorias_disponibles) for i in indices):
-            print(f"Los números deben estar entre 1 y {len(categorias_disponibles)}.")
-        else:
-            break
-
-    seleccionadas = [categorias_disponibles[i] for i in indices]
+            
+    print("\nEscribe los números de 5 categorías que deseas seleccionar, separados por comas (por ejemplo: 1,3,5):")
+    
+    entrada = input("\nTu selección: ").strip()
+    
+    if len(entrada.split(',')) > 5:
+        print("\nHas ingresado más de 5 categorías. Se seleccionarán solo las primeras 5.")
+        entrada = ",".join(entrada.split(",")[:5])
+    
+    for num in entrada.split(","):
+        indice = int(num) - 1
+        category = categorias_disponibles[indice]
+        if category not in seleccionadas:
+            seleccionadas.append(category)
 
     print(f"\nCategorías seleccionadas: {', '.join(seleccionadas)}")
     return seleccionadas
