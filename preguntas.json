@@ -1,83 +1,224 @@
 {
-    "Peliculas":{
-        "100":[
+    "Peliculas": {
+        "100": [
             {
-                "pregunta":"¿Cuál es la película más taquillera de todos los tiempos?",
-                "opciones":["A. Avatar", "B. Avengers: Endgame", "C. Titanic", "D. Star Wars: The Force Awakens"],
-                "respuesta":"A. Avatar"
+                "pregunta": "¿Cuál es la película más taquillera de todos los tiempos?",
+                "opciones": ["A. Avatar", "B. Avengers: Endgame", "C. Titanic", "D. Star Wars: The Force Awakens"],
+                "respuesta": "A. Avatar"
             }
         ],
-        "200":[
+        "200": [
             {
-                "pregunta":"¿Quién dirigió la película 'Inception'?",
-                "opciones":["A. Steven Spielberg", "B. Christopher Nolan", "C. James Cameron", "D. Quentin Tarantino"],
-                "respuesta":"B. Christopher Nolan"
+                "pregunta": "¿Quién dirigió la película 'Inception'?",
+                "opciones": ["A. Steven Spielberg", "B. Christopher Nolan", "C. James Cameron", "D. Quentin Tarantino"],
+                "respuesta": "B. Christopher Nolan"
             }
         ],
-        "300":[
+        "300": [
             {
-                "pregunta":"¿En qué año se estrenó la primera película de 'Toy Story'?",
-                "opciones":["A. 1991", "B. 1993", "C. 1995", "D. 1997"],
-                "respuesta":"C. 1995"
+                "pregunta": "¿En qué año se estrenó la primera película de 'Toy Story'?",
+                "opciones": ["A. 1991", "B. 1993", "C. 1995", "D. 1997"],
+                "respuesta": "C. 1995"
             }
         ],
-        "400":[
+        "400": [
             {
-                "pregunta":"¿Qué película ganó el Óscar a Mejor Película en la ceremonia de 2020?",
-                "opciones":["A. Parasite", "B. 1917", "C. Joker", "D. Once Upon a Time in Hollywood"],
-                "respuesta":"A. Parasite"
+                "pregunta": "¿Qué película ganó el Óscar a Mejor Película en la ceremonia de 2020?",
+                "opciones": ["A. Parasite", "B. 1917", "C. Joker", "D. Once Upon a Time in Hollywood"],
+                "respuesta": "A. Parasite"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿Qué película colombiana fue nominada al Óscar a Mejor Película Internacional en 2016?",
+                "opciones": ["A. La estrategia del caracol", "B. El abrazo de la serpiente", "C. Satanás", "D. Rosario Tijeras"],
+                "respuesta": "B. El abrazo de la serpiente"
             }
         ]
     },
-    "Videojuegos":{
-        "100":[
+    "Videojuegos": {
+        "100": [
             {
-                "pregunta":"¿Cuál es el videojuego más vendido de todos los tiempos?",
-                "opciones":["A. Minecraft", "B. Tetris", "C. Grand Theft Auto V", "D. Wii Sports"],
-                "respuesta":"A. Minecraft"
+                "pregunta": "¿Cuál es el videojuego más vendido de todos los tiempos?",
+                "opciones": ["A. Minecraft", "B. Tetris", "C. Grand Theft Auto V", "D. Wii Sports"],
+                "respuesta": "A. Minecraft"
             }
         ],
-        "200":[
+        "200": [
             {
-                "pregunta":"¿Cómo se llama la princesa que Mario rescata habitualmente en sus juegos?",
-                "opciones":["A. Zelda", "B. Daisy", "C. Samus", "D. Peach"],
-                "respuesta":"D. Peach"
+                "pregunta": "¿Cómo se llama la princesa que Mario rescata habitualmente en sus juegos?",
+                "opciones": ["A. Zelda", "B. Daisy", "C. Samus", "D. Peach"],
+                "respuesta": "D. Peach"
             }
         ],
-        "300":[
+        "300": [
             {
-                "pregunta":"¿Qué estudio desarrolló 'The Witcher 3: Wild Hunt'?",
-                "opciones":["A. CD Projekt Red", "B. Bethesda", "C. BioWare", "D. Ubisoft"],
-                "respuesta":"A. CD Projekt Red"
+                "pregunta": "¿Qué estudio desarrolló 'The Witcher 3: Wild Hunt'?",
+                "opciones": ["A. CD Projekt Red", "B. Bethesda", "C. BioWare", "D. Ubisoft"],
+                "respuesta": "A. CD Projekt Red"
+            }
+        ],
+        "400": [
+            {
+                "pregunta": "¿En qué año se lanzó la primera consola PlayStation en Japón?",
+                "opciones": ["A. 1992", "B. 1994", "C. 1996", "D. 1998"],
+                "respuesta": "B. 1994"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿Quién es el creador original de Minecraft?",
+                "opciones": ["A. Hideo Kojima", "B. Shigeru Miyamoto", "C. Markus 'Notch' Persson", "D. Gabe Newell"],
+                "respuesta": "C. Markus 'Notch' Persson"
             }
         ]
     },
-    "Cultura":{
-        "100":[],
-        "200":[],
-        "300":[],
-        "400":[],
-        "500":[]
+    "Cultura": {
+        "100": [
+            {
+                "pregunta": "¿Qué plato típico bogotano es una sopa de pollo con tres tipos de papa, mazorca y alcaparras?",
+                "opciones": ["A. Sancocho", "B. Mondongo", "C. Cuchuco", "D. Ajiaco santafereño"],
+                "respuesta": "D. Ajiaco santafereño"
+            }
+        ],
+        "200": [
+            {
+                "pregunta": "¿Cómo se llama el cerro de Bogotá que tiene un santuario en la cima y se puede subir en teleférico?",
+                "opciones": ["A. Monserrate", "B. Guadalupe", "C. La Popa", "D. Nutibara"],
+                "respuesta": "A. Monserrate"
+            }
+        ],
+        "300": [
+            {
+                "pregunta": "¿Qué escritor colombiano ganó el Premio Nobel de Literatura en 1982?",
+                "opciones": ["A. Álvaro Mutis", "B. Gabriel García Márquez", "C. Mario Vargas Llosa", "D. Fernando Vallejo"],
+                "respuesta": "B. Gabriel García Márquez"
+            }
+        ],
+        "400": [
+            {
+                "pregunta": "¿Qué museo de Bogotá guarda una de las mayores colecciones de orfebrería prehispánica del mundo?",
+                "opciones": ["A. Museo Botero", "B. Museo Nacional", "C. Museo del Oro", "D. Maloka"],
+                "respuesta": "C. Museo del Oro"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿Qué festival de artes escénicas, realizado en Bogotá cada dos años, es uno de los más grandes del mundo en su género?",
+                "opciones": ["A. Festival Iberoamericano de Teatro", "B. Festival Estéreo Picnic", "C. Feria de las Flores", "D. Carnaval de Barranquilla"],
+                "respuesta": "A. Festival Iberoamericano de Teatro"
+            }
+        ]
     },
-    "Dibujos animados":{
-        "100":[],
-        "200":[],
-        "300":[],
-        "400":[],
-        "500":[]
+    "Dibujos animados": {
+        "100": [
+            {
+                "pregunta": "¿En qué lugar vive Bob Esponja?",
+                "opciones": ["A. Isla Coral", "B. Fondo de Bikini", "C. Atlántida", "D. Villa Marina"],
+                "respuesta": "B. Fondo de Bikini"
+            }
+        ],
+        "200": [
+            {
+                "pregunta": "¿Cómo se llama el protagonista de la serie 'Dragon Ball'?",
+                "opciones": ["A. Vegeta", "B. Krilin", "C. Goku", "D. Gohan"],
+                "respuesta": "C. Goku"
+            }
+        ],
+        "300": [
+            {
+                "pregunta": "En el doblaje latino, ¿cómo se llama el perro de la familia Simpson?",
+                "opciones": ["A. Pluto", "B. Snoopy", "C. Scooby", "D. Ayudante de Santa"],
+                "respuesta": "D. Ayudante de Santa"
+            }
+        ],
+        "400": [
+            {
+                "pregunta": "¿De qué aldea ninja proviene Naruto Uzumaki?",
+                "opciones": ["A. Aldea de la Hoja (Konoha)", "B. Aldea de la Arena", "C. Aldea de la Niebla", "D. Aldea de la Nube"],
+                "respuesta": "A. Aldea de la Hoja (Konoha)"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿Quién es el creador de la serie 'Los Simpson'?",
+                "opciones": ["A. Seth MacFarlane", "B. Trey Parker", "C. Matt Groening", "D. Hayao Miyazaki"],
+                "respuesta": "C. Matt Groening"
+            }
+        ]
     },
-    "Universidad":{
-        "100":[],
-        "200":[],
-        "300":[],
-        "400":[],
-        "500":[]
+    "Universidad": {
+        "100": [
+            {
+                "pregunta": "¿Cuál es la universidad pública más grande de Colombia, con su sede principal en Bogotá?",
+                "opciones": ["A. Universidad Nacional de Colombia", "B. Universidad de Antioquia", "C. Universidad del Valle", "D. Universidad Industrial de Santander"],
+                "respuesta": "A. Universidad Nacional de Colombia"
+            }
+        ],
+        "200": [
+            {
+                "pregunta": "¿Qué universidad bogotana es de tradición jesuita?",
+                "opciones": ["A. Universidad de los Andes", "B. Pontificia Universidad Javeriana", "C. Universidad Externado", "D. Universidad Distrital"],
+                "respuesta": "B. Pontificia Universidad Javeriana"
+            }
+        ],
+        "300": [
+            {
+                "pregunta": "¿Cómo se llama la prueba estatal que presentan los estudiantes al terminar el grado 11 en Colombia?",
+                "opciones": ["A. Saber Pro", "B. ECAES", "C. Saber 11", "D. Prueba Pisa"],
+                "respuesta": "C. Saber 11"
+            }
+        ],
+        "400": [
+            {
+                "pregunta": "¿En qué año fue fundada la universidad nacional de colombia?",
+                "opciones": ["A. 1580", "B. 1653", "C. 1780", "D. 1867"],
+                "respuesta": "B. 1653"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿En qué año fue fundado el Colegio Mayor de Nuestra Señora del Rosario en Bogotá?",
+                "opciones": ["A. 1580", "B. 1653", "C. 1780", "D. 1867"],
+                "respuesta": "B. 1653"
+            }
+        ]
     },
-    "Historia":{
-        "100":[],
-        "200":[],
-        "300":[],
-        "400":[],
-        "500":[]
+    "Historia": {
+        "100": [
+            {
+                "pregunta": "¿Qué día se celebra la independencia de Colombia?",
+                "opciones": ["A. 20 de julio", "B. 7 de agosto", "C. 11 de noviembre", "D. 12 de octubre"],
+                "respuesta": "A. 20 de julio"
+            }
+        ],
+        "200": [
+            {
+                "pregunta": "¿En qué año se libró la Batalla de Boyacá?",
+                "opciones": ["A. 1810", "B. 1816", "C. 1819", "D. 1830"],
+                "respuesta": "C. 1819"
+            }
+        ],
+        "300": [
+            {
+                "pregunta": "¿Quién fundó Bogotá en 1538?",
+                "opciones": ["A. Sebastián de Belalcázar", "B. Pedro de Heredia", "C. Francisco Pizarro", "D. Gonzalo Jiménez de Quesada"],
+                "respuesta": "D. Gonzalo Jiménez de Quesada"
+            }
+        ],
+        "400": [
+            {
+                "pregunta": "¿Qué hecho desató el 'Bogotazo' del 9 de abril de 1948?",
+                "opciones": ["A. El asesinato de Jorge Eliécer Gaitán", "B. La toma del Palacio de Justicia", "C. La renuncia del presidente Ospina", "D. El cierre del Congreso"],
+                "respuesta": "A. El asesinato de Jorge Eliécer Gaitán"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿En qué año se promulgó la actual Constitución Política de Colombia?",
+                "opciones": ["A. 1886", "B. 1863", "C. 1991", "D. 1821"],
+                "respuesta": "C. 1991"
+            }
+        ]
     }
 }
