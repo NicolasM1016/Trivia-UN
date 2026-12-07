@@ -69,7 +69,8 @@ def seleccionar_categorias(datos_preguntas):
     if len(entrada.split(',')) > 5:
         print("\nHas ingresado más de 5 categorías. Se seleccionarán solo las primeras 5.")
         entrada = ",".join(entrada.split(",")[:5])
-    
+
+    seleccionadas = []    
     for num in entrada.split(","):
         indice = int(num) - 1
         category = categorias_disponibles[indice]
@@ -79,6 +80,24 @@ def seleccionar_categorias(datos_preguntas):
     print(f"\nCategorías seleccionadas: {', '.join(seleccionadas)}")
     return seleccionadas
 
+def mostrar_matriz(categorias, usadas):
+    niveles = ["100", "200", "300", "400", "500"]
+    print()
+
+    # Fila de encabezado con los nombres de las categorías
+    for categoria in categorias:
+        print(f"{categoria:<18}", end="")
+    print()
+
+    # Una fila por cada puntaje
+    for nivel in niveles:
+        for categoria in categorias:
+            if (categoria, nivel) in usadas:
+                texto = "--"      # pregunta ya respondida
+            else:
+                texto = nivel
+            print(f"{texto:<18}", end="")
+        print()
 
 def trivia_categorias():
     print("\n\n" + "_" * 25 + "\n")
