@@ -13,13 +13,6 @@ def cargar_preguntas(ruta="preguntas.json"):
 preguntas = cargar_preguntas()
 
 
-def millonario(preguntas):
-    print("Quién quiere ser \033[9mmillonario\033[0m universitario?\n\n")
-    # TODO: implementar este modo según la estructura del JSON
-    # (categoría -> puntaje -> lista de preguntas).
-    print("Este modo todavía está en construcción.")
-
-
 def hacer_pregunta(item, puntos):
     print(f"\n[{puntos} puntos] {item['pregunta']}")
     for opcion in item["opciones"]:
@@ -39,6 +32,76 @@ def hacer_pregunta(item, puntos):
     print(f"Incorrecto. La respuesta era: {item['respuesta']}")
     return 0
 
+
+# ---------------------------------------------------------------------------
+# Modo: Quién quiere ser millonario universitario (a medias)
+# ---------------------------------------------------------------------------
+
+def elegir_categoria(datos_preguntas):
+    categorias = list(datos_preguntas.keys())
+
+    print("\nCategorías disponibles:\n")
+    for i, categoria in enumerate(categorias, start=1):
+        print(f"{i}. {categoria}")
+
+    while True:
+        entrada = input("\nElige una categoría (número): ").strip()
+        if entrada.isdigit() and 1 <= int(entrada) <= len(categorias):
+            return categorias[int(entrada) - 1]
+        print(f"Opción inválida. Escribe un número entre 1 y {len(categorias)}.")
+
+
+def niveles_con_preguntas(datos_preguntas, categoria):
+    """Devuelve [(puntos, lista_de_preguntas), ...] ordenado de menor a mayor,
+    sin los niveles que no tienen preguntas."""
+    niveles = []
+    for puntos, lista in datos_preguntas[categoria].items():
+        if lista:
+            niveles.append((int(puntos), lista))
+    niveles.sort(key=lambda nivel: nivel[0])
+    return niveles
+
+
+def millonario(preguntas):
+    print("Quién quiere ser \033[9mmillonario\033[0m universitario?\n\n")
+    print("Elige una categoría y sube de nivel con cada acierto.")
+    print("Si fallas una pregunta, el juego termina.")
+
+    # El jugador elige categoría; si no tiene preguntas, elige otra
+    while True:
+        categoria = elegir_categoria(preguntas)
+        niveles = niveles_con_preguntas(preguntas, categoria)
+        if niveles:
+            break
+        print("\nEsa categoría todavía no tiene preguntas. Elige otra.")
+
+    print(f"\n--- {categoria} ---")
+
+    acumulado = 0
+    for puntos, lista in niveles:
+        item = random.choice(lista)
+        ganados = hacer_pregunta(item, puntos)
+
+        if ganados == 0:
+            print("\nFin del juego.")
+            break
+
+        acumulado += ganados
+        print(f"Llevas {acumulado} puntos.")
+        # TODO: preguntar si el jugador quiere retirarse con lo acumulado
+        # TODO: agregar comodines (por ejemplo, 50:50)
+    else:
+        print("\n¡Completaste todos los niveles!")
+
+    print(f"\nPuntaje final: {acumulado}")
+    # TODO: decidir qué pasa al fallar (¿se pierde todo o se conserva lo acumulado?)
+    # TODO: guardar el puntaje en archivo_puntajes
+    return acumulado
+
+
+# ---------------------------------------------------------------------------
+# Modo: Trivia por categorías
+# ---------------------------------------------------------------------------
 
 def seleccionar_categorias(datos_preguntas):
     categorias_disponibles = list(datos_preguntas.keys())
@@ -61,43 +124,29 @@ def seleccionar_categorias(datos_preguntas):
     print("\nCategorias disponibles:\n")
     for i, categoria in enumerate(categorias_disponibles, start=1):
         print(f"{i}. {categoria}")
-            
-    print("\nEscribe los números de 5 categorías que deseas seleccionar, separados por comas (por ejemplo: 1,3,5):")
-    
-    entrada = input("\nTu selección: ").strip()
-    
-    if len(entrada.split(',')) > 5:
-        print("\nHas ingresado más de 5 categorías. Se seleccionarán solo las primeras 5.")
-        entrada = ",".join(entrada.split(",")[:5])
 
-    seleccionadas = []    
-    for num in entrada.split(","):
-        indice = int(num) - 1
-        category = categorias_disponibles[indice]
-        if category not in seleccionadas:
-            seleccionadas.append(category)
+    print("\nEscribe los números de 5 categorías distintas, separados por comas (por ejemplo: 1,3,5):")
+
+    while True:
+        entrada = input("\nTu selección: ").strip()
+        try:
+            indices = [int(n) - 1 for n in entrada.split(",")]
+        except ValueError:
+            print("Solo se permiten números separados por comas.")
+            continue
+
+        if len(set(indices)) != 5:
+            print("Debes elegir exactamente 5 categorías distintas.")
+        elif any(i < 0 or i >= len(categorias_disponibles) for i in indices):
+            print(f"Los números deben estar entre 1 y {len(categorias_disponibles)}.")
+        else:
+            break
+
+    seleccionadas = [categorias_disponibles[i] for i in indices]
 
     print(f"\nCategorías seleccionadas: {', '.join(seleccionadas)}")
     return seleccionadas
 
-def mostrar_matriz(categorias, usadas):
-    niveles = ["100", "200", "300", "400", "500"]
-    print()
-
-    # Fila de encabezado con los nombres de las categorías
-    for categoria in categorias:
-        print(f"{categoria:<18}", end="")
-    print()
-
-    # Una fila por cada puntaje
-    for nivel in niveles:
-        for categoria in categorias:
-            if (categoria, nivel) in usadas:
-                texto = "--"      # pregunta ya respondida
-            else:
-                texto = nivel
-            print(f"{texto:<18}", end="")
-        print()
 
 def trivia_categorias():
     print("\n\n" + "_" * 25 + "\n")
@@ -120,6 +169,10 @@ def trivia_categorias():
     # TODO: guardar el puntaje en archivo_puntajes
     return puntaje_total
 
+
+# ---------------------------------------------------------------------------
+# Menú
+# ---------------------------------------------------------------------------
 
 def ver_puntajes():
     # TODO: leer y mostrar los puntajes guardados en archivo_puntajes
@@ -158,4 +211,3 @@ def leer_opcion():
 
 if __name__ == "__main__":
     leer_opcion()
-
