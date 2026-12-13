@@ -161,7 +161,7 @@ def mostrar_matriz(categorias, usadas):
                 texto = nivel
             print(f"{texto:<18}", end="")
         print()
-
+        
 def trivia_categorias():
     print("\n\n" + "_" * 25 + "\n")
     print("  Trivia de categorías")
@@ -170,19 +170,48 @@ def trivia_categorias():
     print("\nEn este modo, tendrás que responder preguntas de diferentes categorías. Cada pregunta tiene un puntaje diferente, y tu objetivo es acumular la mayor cantidad de puntos posible.")
     categorias_elegidas = seleccionar_categorias(preguntas)
 
+    niveles = ["100", "200", "300", "400", "500"]
+    usadas = set() # Respondidas
     puntaje_total = 0
-    for categoria in categorias_elegidas:
-        print(f"\n--- {categoria} ---")
-        for puntos, lista in preguntas[categoria].items():
-            if not lista:
-                continue  # TODO: llenar el JSON con más preguntas
-            item = random.choice(lista)
-            puntaje_total += hacer_pregunta(item, int(puntos))
+    total_casillas = len(categorias_elegidas) * len(niveles)
+    
+    while len(usadas) < total_casillas:
+        mostrar_matriz(categorias_elegidas, usadas)
+        print(f"\nPuntaje actual: {puntaje_total} puntos")
+        
+        print("\nCategorías:")
+        for i, categoria in enumerate(categorias_elegidas, start=1):
+            print(f"  {i}. {categoria}")
+            
+        selec_cat = input("Elige categoría (número, nombre o 'salir' para terminar): ").strip()
+        
+        if selec_cat.lower() == "salir":
+            break
+        if selec_cat.isdigit() and 1 <= int(selec_cat) <= len(categorias_elegidas):
+            categoria_sel = categorias_elegidas[int(selec_cat) - 1]
+        elif selec_cat in categorias_elegidas:
+            categoria_sel = selec_cat
+        else:
+            print("Categoría inválida. Intenta de nuevo.")
+            continue
+        
+        ptj_sel = input("Elige puntaje (100, 200, 300, 400, 500): ").strip()
+        if ptj_sel not in niveles:
+            print("Puntaje inválido. Intenta de nuevo.")
+            continue
+        
+        if (categoria_sel, ptj_sel) in usadas:
+            print("Esa pregunta ya fue respondida. Elige otra.")
+            continue
+        
+        preguntss = preguntas.get(categoria_sel, {}).get(ptj_sel, [])
 
-    print(f"\nPuntaje final: {puntaje_total}")
-    # TODO: guardar el puntaje en archivo_puntajes
-    return puntaje_total
-
+        item = random.choice(preguntss)
+        usadas.add((categoria_sel, ptj_sel))
+        puntaje_total += hacer_pregunta(item, int(ptj_sel))
+    
+    mostrar_matriz(categorias_elegidas, usadas)
+    print(f"\nPuntaje final: {puntaje_total} puntos")
 
 # ---------------------------------------------------------------------------
 # Menú
