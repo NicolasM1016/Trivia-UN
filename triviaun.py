@@ -46,7 +46,7 @@ def guardar_puntaje(modo, puntaje):
 
 
 # ---------------------------------------------------------------------------
-# Modo: Quién quiere ser millonario universitario (a medias)
+# Modo: Quién quiere ser millonario universitario
 # ---------------------------------------------------------------------------
 
 def elegir_categoria(datos_preguntas):
@@ -74,10 +74,102 @@ def niveles_con_preguntas(datos_preguntas, categoria):
     return niveles
 
 
+# Si el jugador falla, conserva este porcentaje de lo acumulado (0 = lo pierde todo).
+PORCENTAJE_AL_FALLAR = 50
+
+
+def preguntar_millonario(item, puntos, comodin):
+    """Hace una pregunta del modo millonario.
+
+    Además de A, B, C o D, el jugador puede escribir:
+      R  -> retirarse con lo acumulado
+      50 -> usar el comodín 50:50 (solo una vez por partida)
+
+    Devuelve (resultado, comodin) donde resultado es
+    "correcta", "incorrecta" o "retiro", y comodin indica si
+    todavía queda disponible.
+    """
+    correcta = item["respuesta"][0].upper()
+    opciones = list(item["opciones"])
+
+    print(f"\n[{puntos} puntos] {item['pregunta']}")
+    for opcion in opciones:
+        print(opcion)
+
+    while True:
+        letras = [opcion[0].upper() for opcion in opciones]
+        extras = "R = retirarse"
+        if comodin:
+            extras += ", 50 = comodín 50:50"
+        respuesta = input(f"\nTu respuesta ({', '.join(letras)}) [{extras}]: ").strip().upper()
+
+        if respuesta == "R":
+            return "retiro", comodin
+
+        if respuesta == "50" and comodin:
+            incorrectas = [letra for letra in letras if letra != correcta]
+            if len(incorrectas) >= 2:
+                eliminadas = random.sample(incorrectas, 2)
+                opciones = [o for o in opciones if o[0].upper() not in eliminadas]
+                comodin = False
+                print("\nComodín 50:50 usado. Quedan estas opciones:")
+                for opcion in opciones:
+                    print(opcion)
+            else:
+                print("No se puede usar el comodín en esta pregunta.")
+            continue
+
+        if respuesta in letras:
+            break
+        print("Opción inválida.")
+
+    if respuesta == correcta:
+        print("¡Correcto!")
+        return "correcta", comodin
+
+    print(f"Incorrecto. La respuesta era: {item['respuesta']}")
+    return "incorrecta", comodin
+
+
+def jugar_niveles(niveles, indice, acumulado, comodin):
+    """Juega los niveles de forma RECURSIVA.
+
+    Cada llamada se encarga de UN nivel y, si el jugador acierta,
+    se llama a sí misma para el siguiente (indice + 1).
+    Devuelve el puntaje final de la partida.
+    """
+    # Caso base: ya no quedan niveles, el jugador ganó todo
+    if indice == len(niveles):
+        print("\n¡Completaste todos los niveles!")
+        return acumulado
+
+    puntos, lista = niveles[indice]
+    item = random.choice(lista)
+    resultado, comodin = preguntar_millonario(item, puntos, comodin)
+
+    # Caso base: el jugador se retira y conserva todo
+    if resultado == "retiro":
+        print(f"\nTe retiraste con {acumulado} puntos.")
+        return acumulado
+
+    # Caso base: el jugador falla y conserva solo una parte
+    if resultado == "incorrecta":
+        conservado = acumulado * PORCENTAJE_AL_FALLAR // 100
+        print(f"\nFin del juego. Te quedas con {conservado} puntos.")
+        return conservado
+
+    # Caso recursivo: acertó, suma y pasa al siguiente nivel
+    acumulado += puntos
+    print(f"Llevas {acumulado} puntos.")
+    return jugar_niveles(niveles, indice + 1, acumulado, comodin)
+
+
 def millonario(preguntas):
     print("Quién quiere ser \033[9mmillonario\033[0m universitario?\n\n")
     print("Elige una categoría y sube de nivel con cada acierto.")
-    print("Si fallas una pregunta, el juego termina.")
+    print("Puedes escribir R para retirarte con lo acumulado,")
+    print("y usar una vez el comodín 50:50 escribiendo 50.")
+    print(f"Si fallas una pregunta, te quedas con el {PORCENTAJE_AL_FALLAR}% de lo acumulado.")
 
     # El jugador elige categoría; si no tiene preguntas, elige otra
     while True:
@@ -89,24 +181,9 @@ def millonario(preguntas):
 
     print(f"\n--- {categoria} ---")
 
-    acumulado = 0
-    for puntos, lista in niveles:
-        item = random.choice(lista)
-        ganados = hacer_pregunta(item, puntos)
-
-        if ganados == 0:
-            print("\nFin del juego.")
-            break
-
-        acumulado += ganados
-        print(f"Llevas {acumulado} puntos.")
-        # TODO: preguntar si el jugador quiere retirarse con lo acumulado
-        # TODO: agregar comodines (por ejemplo, 50:50)
-    else:
-        print("\n¡Completaste todos los niveles!")
+    acumulado = jugar_niveles(niveles, 0, 0, True)
 
     print(f"\nPuntaje final: {acumulado}")
-    # TODO: decidir qué pasa al fallar (¿se pierde todo o se conserva lo acumulado?)
     guardar_puntaje("Millonario", acumulado)
     return acumulado
 
