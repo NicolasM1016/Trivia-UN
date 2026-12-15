@@ -5,6 +5,16 @@
                 "pregunta": "¿Cuál es la película más taquillera de todos los tiempos?",
                 "opciones": ["A. Avatar", "B. Avengers: Endgame", "C. Titanic", "D. Star Wars: The Force Awakens"],
                 "respuesta": "A. Avatar"
+            },
+            {
+                "pregunta": "¿Qué animal es Simba en 'El Rey León'?",
+                "opciones": ["A. Tigre", "B. León", "C. Leopardo", "D. Pantera"],
+                "respuesta": "B. León"
+            },
+            {
+                "pregunta": "¿Cómo se llama el joven mago protagonista de la saga creada por J.K. Rowling?",
+                "opciones": ["A. Harry Potter", "B. Percy Jackson", "C. Merlín", "D. Gandalf"],
+                "respuesta": "A. Harry Potter"
             }
         ],
         "200": [
@@ -12,6 +22,16 @@
                 "pregunta": "¿Quién dirigió la película 'Inception'?",
                 "opciones": ["A. Steven Spielberg", "B. Christopher Nolan", "C. James Cameron", "D. Quentin Tarantino"],
                 "respuesta": "B. Christopher Nolan"
+            },
+            {
+                "pregunta": "¿Qué actor interpreta a Jack Sparrow en 'Piratas del Caribe'?",
+                "opciones": ["A. Orlando Bloom", "B. Brad Pitt", "C. Johnny Depp", "D. Tom Cruise"],
+                "respuesta": "C. Johnny Depp"
+            },
+            {
+                "pregunta": "¿Cómo se llama el villano de 'Star Wars' que es el padre de Luke Skywalker?",
+                "opciones": ["A. Darth Maul", "B. Darth Vader", "C. Kylo Ren", "D. Palpatine"],
+                "respuesta": "B. Darth Vader"
             }
         ],
         "300": [
@@ -19,6 +39,16 @@
                 "pregunta": "¿En qué año se estrenó la primera película de 'Toy Story'?",
                 "opciones": ["A. 1991", "B. 1993", "C. 1995", "D. 1997"],
                 "respuesta": "C. 1995"
+            },
+            {
+                "pregunta": "¿Quién dirigió 'Titanic' (1997)?",
+                "opciones": ["A. James Cameron", "B. Ridley Scott", "C. Peter Jackson", "D. Martin Scorsese"],
+                "respuesta": "A. James Cameron"
+            },
+            {
+                "pregunta": "¿Qué película animada de Pixar, estrenada en 2017, gira en torno al Día de Muertos?",
+                "opciones": ["A. Soul", "B. Encanto", "C. Coco", "D. Moana"],
+                "respuesta": "C. Coco"
             }
         ],
         "400": [
@@ -26,6 +56,16 @@
                 "pregunta": "¿Qué película ganó el Óscar a Mejor Película en la ceremonia de 2020?",
                 "opciones": ["A. Parasite", "B. 1917", "C. Joker", "D. Once Upon a Time in Hollywood"],
                 "respuesta": "A. Parasite"
+            },
+            {
+                "pregunta": "¿Qué película de 1994 protagonizada por Tom Hanks incluye la frase 'la vida es como una caja de chocolates'?",
+                "opciones": ["A. Cast Away", "B. Forrest Gump", "C. Apollo 13", "D. Philadelphia"],
+                "respuesta": "B. Forrest Gump"
+            },
+            {
+                "pregunta": "¿Qué actor interpretó al Joker en 'The Dark Knight' (2008)?",
+                "opciones": ["A. Joaquin Phoenix", "B. Jared Leto", "C. Jack Nicholson", "D. Heath Ledger"],
+                "respuesta": "D. Heath Ledger"
             }
         ],
         "500": [
@@ -33,6 +73,16 @@
                 "pregunta": "¿Qué película colombiana fue nominada al Óscar a Mejor Película Internacional en 2016?",
                 "opciones": ["A. La estrategia del caracol", "B. El abrazo de la serpiente", "C. Satanás", "D. Rosario Tijeras"],
                 "respuesta": "B. El abrazo de la serpiente"
+            },
+            {
+                "pregunta": "¿Quién dirigió la película colombiana 'El abrazo de la serpiente'?",
+                "opciones": ["A. Ciro Guerra", "B. Víctor Gaviria", "C. Sergio Cabrera", "D. Rodrigo Triana"],
+                "respuesta": "A. Ciro Guerra"
+            },
+            {
+                "pregunta": "¿Cuántos premios Óscar ganó la película 'Titanic'?",
+                "opciones": ["A. 9", "B. 11", "C. 13", "D. 14"],
+                "respuesta": "B. 11"
             }
         ]
     },
@@ -42,6 +92,16 @@
                 "pregunta": "¿Cuál es el videojuego más vendido de todos los tiempos?",
                 "opciones": ["A. Minecraft", "B. Tetris", "C. Grand Theft Auto V", "D. Wii Sports"],
                 "respuesta": "A. Minecraft"
+            },
+            {
+                "pregunta": "¿Cómo se llama el erizo azul mascota de Sega?",
+                "opciones": ["A. Knuckles", "B. Tails", "C. Shadow", "D. Sonic"],
+                "respuesta": "D. Sonic"
+            },
+            {
+                "pregunta": "¿De qué color es Pac-Man?",
+                "opciones": ["A. Rojo", "B. Amarillo", "C. Azul", "D. Verde"],
+                "respuesta": "B. Amarillo"
             }
         ],
         "200": [
@@ -49,6 +109,16 @@
                 "pregunta": "¿Cómo se llama la princesa que Mario rescata habitualmente en sus juegos?",
                 "opciones": ["A. Zelda", "B. Daisy", "C. Samus", "D. Peach"],
                 "respuesta": "D. Peach"
+            },
+            {
+                "pregunta": "¿Cómo se llama el protagonista de la saga 'The Legend of Zelda'?",
+                "opciones": ["A. Zelda", "B. Ganon", "C. Link", "D. Epona"],
+                "respuesta": "C. Link"
+            },
+            {
+                "pregunta": "¿Cuál es el Pokémon de tipo eléctrico que acompaña a Ash en el anime?",
+                "opciones": ["A. Pikachu", "B. Charmander", "C. Squirtle", "D. Bulbasaur"],
+                "respuesta": "A. Pikachu"
             }
         ],
         "300": [
@@ -56,6 +126,16 @@
                 "pregunta": "¿Qué estudio desarrolló 'The Witcher 3: Wild Hunt'?",
                 "opciones": ["A. CD Projekt Red", "B. Bethesda", "C. BioWare", "D. Ubisoft"],
                 "respuesta": "A. CD Projekt Red"
+            },
+            {
+                "pregunta": "¿Qué empresa creó 'Super Mario Bros.'?",
+                "opciones": ["A. Sega", "B. Sony", "C. Nintendo", "D. Atari"],
+                "respuesta": "C. Nintendo"
+            },
+            {
+                "pregunta": "¿Cómo se llama el popular battle royale de Epic Games?",
+                "opciones": ["A. PUBG", "B. Fortnite", "C. Apex Legends", "D. Warzone"],
+                "respuesta": "B. Fortnite"
             }
         ],
         "400": [
@@ -63,6 +143,16 @@
                 "pregunta": "¿En qué año se lanzó la primera consola PlayStation en Japón?",
                 "opciones": ["A. 1992", "B. 1994", "C. 1996", "D. 1998"],
                 "respuesta": "B. 1994"
+            },
+            {
+                "pregunta": "¿Cómo se llama el protagonista de la saga 'Halo'?",
+                "opciones": ["A. Marcus Fenix", "B. Gordon Freeman", "C. Master Chief", "D. Doomguy"],
+                "respuesta": "C. Master Chief"
+            },
+            {
+                "pregunta": "¿Qué empresa creó la consola Xbox?",
+                "opciones": ["A. Microsoft", "B. Sony", "C. Nintendo", "D. Sega"],
+                "respuesta": "A. Microsoft"
             }
         ],
         "500": [
@@ -70,6 +160,16 @@
                 "pregunta": "¿Quién es el creador original de Minecraft?",
                 "opciones": ["A. Hideo Kojima", "B. Shigeru Miyamoto", "C. Markus 'Notch' Persson", "D. Gabe Newell"],
                 "respuesta": "C. Markus 'Notch' Persson"
+            },
+            {
+                "pregunta": "¿Qué videojuego de Atari de 1972 fue uno de los primeros grandes éxitos comerciales?",
+                "opciones": ["A. Space Invaders", "B. Pong", "C. Asteroids", "D. Breakout"],
+                "respuesta": "B. Pong"
+            },
+            {
+                "pregunta": "¿Qué empresa creó 'Half-Life' y la plataforma de distribución Steam?",
+                "opciones": ["A. Valve", "B. Epic Games", "C. Blizzard", "D. EA"],
+                "respuesta": "A. Valve"
             }
         ]
     },
@@ -79,6 +179,16 @@
                 "pregunta": "¿Qué plato típico bogotano es una sopa de pollo con tres tipos de papa, mazorca y alcaparras?",
                 "opciones": ["A. Sancocho", "B. Mondongo", "C. Cuchuco", "D. Ajiaco santafereño"],
                 "respuesta": "D. Ajiaco santafereño"
+            },
+            {
+                "pregunta": "¿Cuál es el ave símbolo de Colombia que aparece en el escudo nacional?",
+                "opciones": ["A. Cóndor de los Andes", "B. Guacamaya", "C. Águila real", "D. Colibrí"],
+                "respuesta": "A. Cóndor de los Andes"
+            },
+            {
+                "pregunta": "¿Cuál es la capital de Colombia?",
+                "opciones": ["A. Medellín", "B. Cali", "C. Bogotá", "D. Barranquilla"],
+                "respuesta": "C. Bogotá"
             }
         ],
         "200": [
@@ -86,6 +196,16 @@
                 "pregunta": "¿Cómo se llama el cerro de Bogotá que tiene un santuario en la cima y se puede subir en teleférico?",
                 "opciones": ["A. Monserrate", "B. Guadalupe", "C. La Popa", "D. Nutibara"],
                 "respuesta": "A. Monserrate"
+            },
+            {
+                "pregunta": "¿Qué baile típico es de los más representativos de la Costa Caribe colombiana?",
+                "opciones": ["A. Joropo", "B. Cumbia", "C. Bambuco", "D. Sanjuanero"],
+                "respuesta": "B. Cumbia"
+            },
+            {
+                "pregunta": "¿Cómo se llama la plaza principal de Bogotá, ubicada frente al Capitolio Nacional?",
+                "opciones": ["A. Plaza de Toros", "B. Plaza de Mercado", "C. Plaza de Bolívar", "D. Plaza de Lourdes"],
+                "respuesta": "C. Plaza de Bolívar"
             }
         ],
         "300": [
@@ -93,6 +213,16 @@
                 "pregunta": "¿Qué escritor colombiano ganó el Premio Nobel de Literatura en 1982?",
                 "opciones": ["A. Álvaro Mutis", "B. Gabriel García Márquez", "C. Mario Vargas Llosa", "D. Fernando Vallejo"],
                 "respuesta": "B. Gabriel García Márquez"
+            },
+            {
+                "pregunta": "¿Qué instrumento es fundamental en el vallenato?",
+                "opciones": ["A. Arpa", "B. Tiple", "C. Marimba", "D. Acordeón"],
+                "respuesta": "D. Acordeón"
+            },
+            {
+                "pregunta": "¿Qué artista colombiano es famoso por sus esculturas y pinturas de figuras voluminosas?",
+                "opciones": ["A. Fernando Botero", "B. Oswaldo Guayasamín", "C. Alejandro Obregón", "D. Débora Arango"],
+                "respuesta": "A. Fernando Botero"
             }
         ],
         "400": [
@@ -100,6 +230,16 @@
                 "pregunta": "¿Qué museo de Bogotá guarda una de las mayores colecciones de orfebrería prehispánica del mundo?",
                 "opciones": ["A. Museo Botero", "B. Museo Nacional", "C. Museo del Oro", "D. Maloka"],
                 "respuesta": "C. Museo del Oro"
+            },
+            {
+                "pregunta": "¿Qué novela de Gabriel García Márquez narra la historia de la familia Buendía?",
+                "opciones": ["A. El amor en los tiempos del cólera", "B. Cien años de soledad", "C. Crónica de una muerte anunciada", "D. La hojarasca"],
+                "respuesta": "B. Cien años de soledad"
+            },
+            {
+                "pregunta": "¿Qué famoso carnaval colombiano fue reconocido por la UNESCO como Patrimonio de la Humanidad?",
+                "opciones": ["A. Carnaval de Negros y Blancos", "B. Feria de Cali", "C. Carnaval de Barranquilla", "D. Festival de la Leyenda Vallenata"],
+                "respuesta": "C. Carnaval de Barranquilla"
             }
         ],
         "500": [
@@ -107,6 +247,16 @@
                 "pregunta": "¿Qué festival de artes escénicas, realizado en Bogotá cada dos años, es uno de los más grandes del mundo en su género?",
                 "opciones": ["A. Festival Iberoamericano de Teatro", "B. Festival Estéreo Picnic", "C. Feria de las Flores", "D. Carnaval de Barranquilla"],
                 "respuesta": "A. Festival Iberoamericano de Teatro"
+            },
+            {
+                "pregunta": "¿En qué departamento colombiano se encuentra el Parque Arqueológico de San Agustín, famoso por sus estatuas de piedra?",
+                "opciones": ["A. Boyacá", "B. Cauca", "C. Nariño", "D. Huila"],
+                "respuesta": "D. Huila"
+            },
+            {
+                "pregunta": "¿Cuál es el nombre indígena de la 'Ciudad Perdida' en la Sierra Nevada de Santa Marta?",
+                "opciones": ["A. Teyuna", "B. Tierradentro", "C. Pasca", "D. Sogamoso"],
+                "respuesta": "A. Teyuna"
             }
         ]
     },
@@ -116,6 +266,16 @@
                 "pregunta": "¿En qué lugar vive Bob Esponja?",
                 "opciones": ["A. Isla Coral", "B. Fondo de Bikini", "C. Atlántida", "D. Villa Marina"],
                 "respuesta": "B. Fondo de Bikini"
+            },
+            {
+                "pregunta": "¿De qué color es Bob Esponja?",
+                "opciones": ["A. Rosado", "B. Verde", "C. Amarillo", "D. Azul"],
+                "respuesta": "C. Amarillo"
+            },
+            {
+                "pregunta": "¿Cómo se llama el ratón más famoso de Disney?",
+                "opciones": ["A. Mickey Mouse", "B. Jerry", "C. Speedy Gonzales", "D. Stuart Little"],
+                "respuesta": "A. Mickey Mouse"
             }
         ],
         "200": [
@@ -123,6 +283,16 @@
                 "pregunta": "¿Cómo se llama el protagonista de la serie 'Dragon Ball'?",
                 "opciones": ["A. Vegeta", "B. Krilin", "C. Goku", "D. Gohan"],
                 "respuesta": "C. Goku"
+            },
+            {
+                "pregunta": "¿Qué tipo de animal es Patricio Estrella?",
+                "opciones": ["A. Pulpo", "B. Cangrejo", "C. Ardilla", "D. Estrella de mar"],
+                "respuesta": "D. Estrella de mar"
+            },
+            {
+                "pregunta": "¿Cómo se llama el gato que siempre persigue al ratón Jerry?",
+                "opciones": ["A. Silvestre", "B. Garfield", "C. Tom", "D. Félix"],
+                "respuesta": "C. Tom"
             }
         ],
         "300": [
@@ -130,6 +300,16 @@
                 "pregunta": "En el doblaje latino, ¿cómo se llama el perro de la familia Simpson?",
                 "opciones": ["A. Pluto", "B. Snoopy", "C. Scooby", "D. Ayudante de Santa"],
                 "respuesta": "D. Ayudante de Santa"
+            },
+            {
+                "pregunta": "¿Cómo se llama el mono amigo de Dora la Exploradora?",
+                "opciones": ["A. Botas", "B. Swiper", "C. Mochila", "D. Tico"],
+                "respuesta": "A. Botas"
+            },
+            {
+                "pregunta": "¿Cómo se llama el hijo mayor de Homero y Marge Simpson?",
+                "opciones": ["A. Milhouse", "B. Bart", "C. Ned", "D. Nelson"],
+                "respuesta": "B. Bart"
             }
         ],
         "400": [
@@ -137,6 +317,16 @@
                 "pregunta": "¿De qué aldea ninja proviene Naruto Uzumaki?",
                 "opciones": ["A. Aldea de la Hoja (Konoha)", "B. Aldea de la Arena", "C. Aldea de la Niebla", "D. Aldea de la Nube"],
                 "respuesta": "A. Aldea de la Hoja (Konoha)"
+            },
+            {
+                "pregunta": "¿Cómo se llama el protagonista humano de 'Hora de Aventura', que viaja con su perro Jake?",
+                "opciones": ["A. Marceline", "B. Finn", "C. Gunter", "D. Rey Helado"],
+                "respuesta": "B. Finn"
+            },
+            {
+                "pregunta": "¿Cómo se llama el ataque característico de Goku en 'Dragon Ball'?",
+                "opciones": ["A. Rasengan", "B. Genkidama", "C. Kamehameha", "D. Final Flash"],
+                "respuesta": "C. Kamehameha"
             }
         ],
         "500": [
@@ -144,6 +334,16 @@
                 "pregunta": "¿Quién es el creador de la serie 'Los Simpson'?",
                 "opciones": ["A. Seth MacFarlane", "B. Trey Parker", "C. Matt Groening", "D. Hayao Miyazaki"],
                 "respuesta": "C. Matt Groening"
+            },
+            {
+                "pregunta": "¿Quién es el creador de 'Bob Esponja'?",
+                "opciones": ["A. Stephen Hillenburg", "B. Butch Hartman", "C. Craig McCracken", "D. Pendleton Ward"],
+                "respuesta": "A. Stephen Hillenburg"
+            },
+            {
+                "pregunta": "¿En qué país se fundó el estudio de animación Ghibli?",
+                "opciones": ["A. Corea del Sur", "B. China", "C. Estados Unidos", "D. Japón"],
+                "respuesta": "D. Japón"
             }
         ]
     },
@@ -153,6 +353,16 @@
                 "pregunta": "¿Cuál es la universidad pública más grande de Colombia, con su sede principal en Bogotá?",
                 "opciones": ["A. Universidad Nacional de Colombia", "B. Universidad de Antioquia", "C. Universidad del Valle", "D. Universidad Industrial de Santander"],
                 "respuesta": "A. Universidad Nacional de Colombia"
+            },
+            {
+                "pregunta": "¿Cómo se llama el campus principal de la Universidad Nacional en Bogotá?",
+                "opciones": ["A. Ciudad Blanca", "B. Ciudad Universitaria", "C. Campus del Saber", "D. Ciudad Académica"],
+                "respuesta": "B. Ciudad Universitaria"
+            },
+            {
+                "pregunta": "¿Qué entidad colombiana ofrece créditos educativos y becas para estudiar en la universidad?",
+                "opciones": ["A. SENA", "B. DIAN", "C. ICETEX", "D. DANE"],
+                "respuesta": "C. ICETEX"
             }
         ],
         "200": [
@@ -160,6 +370,16 @@
                 "pregunta": "¿Qué universidad bogotana es de tradición jesuita?",
                 "opciones": ["A. Universidad de los Andes", "B. Pontificia Universidad Javeriana", "C. Universidad Externado", "D. Universidad Distrital"],
                 "respuesta": "B. Pontificia Universidad Javeriana"
+            },
+            {
+                "pregunta": "¿Cuál de estas es una universidad pública de Bogotá?",
+                "opciones": ["A. Pontificia Universidad Javeriana", "B. Universidad de los Andes", "C. Universidad del Rosario", "D. Universidad Distrital Francisco José de Caldas"],
+                "respuesta": "D. Universidad Distrital Francisco José de Caldas"
+            },
+            {
+                "pregunta": "¿Qué universidad de Bogotá fue fundada por los dominicos y lleva el nombre de un santo?",
+                "opciones": ["A. Universidad Santo Tomás", "B. Universidad San Buenaventura", "C. Universidad Libre", "D. Universidad Piloto"],
+                "respuesta": "A. Universidad Santo Tomás"
             }
         ],
         "300": [
@@ -167,13 +387,33 @@
                 "pregunta": "¿Cómo se llama la prueba estatal que presentan los estudiantes al terminar el grado 11 en Colombia?",
                 "opciones": ["A. Saber Pro", "B. ECAES", "C. Saber 11", "D. Prueba Pisa"],
                 "respuesta": "C. Saber 11"
+            },
+            {
+                "pregunta": "¿Cómo se llama la unidad con la que se mide el trabajo académico de un estudiante en la universidad colombiana?",
+                "opciones": ["A. Crédito académico", "B. Nota mínima", "C. Semestre base", "D. Hora cátedra"],
+                "respuesta": "A. Crédito académico"
+            },
+            {
+                "pregunta": "¿Qué facultad de la Universidad Nacional en Bogotá ofrece Ingeniería de Sistemas?",
+                "opciones": ["A. Facultad de Ciencias", "B. Facultad de Artes", "C. Facultad de Derecho", "D. Facultad de Ingeniería"],
+                "respuesta": "D. Facultad de Ingeniería"
             }
         ],
         "400": [
             {
-                "pregunta": "¿En qué año fue fundada la universidad nacional de colombia?",
+                "pregunta": "¿En qué año fue fundada la Universidad Nacional de Colombia?",
                 "opciones": ["A. 1580", "B. 1653", "C. 1780", "D. 1867"],
-                "respuesta": "B. 1653"
+                "respuesta": "D. 1867"
+            },
+            {
+                "pregunta": "¿Cómo se llama la prueba que presentan los universitarios colombianos al final de su carrera?",
+                "opciones": ["A. Saber 11", "B. Saber Pro", "C. Prueba Icfes Inicial", "D. Examen de Estado Superior"],
+                "respuesta": "B. Saber Pro"
+            },
+            {
+                "pregunta": "¿Qué escritor da nombre a la Biblioteca Central de la Universidad Nacional en Bogotá?",
+                "opciones": ["A. Jorge Isaacs", "B. Gabriel García Márquez", "C. José Asunción Silva", "D. Álvaro Mutis"],
+                "respuesta": "B. Gabriel García Márquez"
             }
         ],
         "500": [
@@ -181,6 +421,16 @@
                 "pregunta": "¿En qué año fue fundado el Colegio Mayor de Nuestra Señora del Rosario en Bogotá?",
                 "opciones": ["A. 1580", "B. 1653", "C. 1780", "D. 1867"],
                 "respuesta": "B. 1653"
+            },
+            {
+                "pregunta": "¿Qué ley de 1992 organiza el servicio público de la educación superior en Colombia?",
+                "opciones": ["A. Ley 115", "B. Ley 100", "C. Ley 30", "D. Ley 1581"],
+                "respuesta": "C. Ley 30"
+            },
+            {
+                "pregunta": "¿Cuál de estas ciudades NO tiene una sede de la Universidad Nacional de Colombia?",
+                "opciones": ["A. Medellín", "B. Manizales", "C. Palmira", "D. Bucaramanga"],
+                "respuesta": "D. Bucaramanga"
             }
         ]
     },
@@ -190,6 +440,16 @@
                 "pregunta": "¿Qué día se celebra la independencia de Colombia?",
                 "opciones": ["A. 20 de julio", "B. 7 de agosto", "C. 11 de noviembre", "D. 12 de octubre"],
                 "respuesta": "A. 20 de julio"
+            },
+            {
+                "pregunta": "¿Quién es conocido como 'El Libertador'?",
+                "opciones": ["A. Francisco de Paula Santander", "B. Antonio Nariño", "C. Simón Bolívar", "D. José de San Martín"],
+                "respuesta": "C. Simón Bolívar"
+            },
+            {
+                "pregunta": "¿Qué país colonizó el territorio de la actual Colombia?",
+                "opciones": ["A. Portugal", "B. España", "C. Inglaterra", "D. Francia"],
+                "respuesta": "B. España"
             }
         ],
         "200": [
@@ -197,6 +457,16 @@
                 "pregunta": "¿En qué año se libró la Batalla de Boyacá?",
                 "opciones": ["A. 1810", "B. 1816", "C. 1819", "D. 1830"],
                 "respuesta": "C. 1819"
+            },
+            {
+                "pregunta": "¿Cómo se llamó la unión de Colombia, Venezuela, Ecuador y Panamá creada por Bolívar?",
+                "opciones": ["A. Gran Colombia", "B. Nueva Granada", "C. Confederación Andina", "D. Provincias Unidas"],
+                "respuesta": "A. Gran Colombia"
+            },
+            {
+                "pregunta": "¿Qué heroína de la independencia fue fusilada en Bogotá en 1817?",
+                "opciones": ["A. Manuela Sáenz", "B. Policarpa Salavarrieta", "C. Antonia Santos", "D. Manuela Beltrán"],
+                "respuesta": "B. Policarpa Salavarrieta"
             }
         ],
         "300": [
@@ -204,6 +474,16 @@
                 "pregunta": "¿Quién fundó Bogotá en 1538?",
                 "opciones": ["A. Sebastián de Belalcázar", "B. Pedro de Heredia", "C. Francisco Pizarro", "D. Gonzalo Jiménez de Quesada"],
                 "respuesta": "D. Gonzalo Jiménez de Quesada"
+            },
+            {
+                "pregunta": "¿Qué pueblo indígena habitaba la sabana de Bogotá antes de la llegada de los españoles?",
+                "opciones": ["A. Tayronas", "B. Muiscas", "C. Quimbayas", "D. Zenúes"],
+                "respuesta": "B. Muiscas"
+            },
+            {
+                "pregunta": "¿Cómo se conoce el periodo de violencia bipartidista que se intensificó en Colombia desde 1948?",
+                "opciones": ["A. La Regeneración", "B. El Frente Nacional", "C. La Violencia", "D. La Patria Boba"],
+                "respuesta": "C. La Violencia"
             }
         ],
         "400": [
@@ -211,6 +491,16 @@
                 "pregunta": "¿Qué hecho desató el 'Bogotazo' del 9 de abril de 1948?",
                 "opciones": ["A. El asesinato de Jorge Eliécer Gaitán", "B. La toma del Palacio de Justicia", "C. La renuncia del presidente Ospina", "D. El cierre del Congreso"],
                 "respuesta": "A. El asesinato de Jorge Eliécer Gaitán"
+            },
+            {
+                "pregunta": "¿En qué año se separó Panamá de Colombia?",
+                "opciones": ["A. 1886", "B. 1903", "C. 1914", "D. 1948"],
+                "respuesta": "B. 1903"
+            },
+            {
+                "pregunta": "¿Qué hecho ocurrió en Bogotá el 6 de noviembre de 1985?",
+                "opciones": ["A. El Bogotazo", "B. La firma de la Constitución", "C. La caída del puente de Chirajara", "D. La toma del Palacio de Justicia"],
+                "respuesta": "D. La toma del Palacio de Justicia"
             }
         ],
         "500": [
@@ -218,6 +508,190 @@
                 "pregunta": "¿En qué año se promulgó la actual Constitución Política de Colombia?",
                 "opciones": ["A. 1886", "B. 1863", "C. 1991", "D. 1821"],
                 "respuesta": "C. 1991"
+            },
+            {
+                "pregunta": "¿Qué presidente colombiano firmó el acuerdo de paz con las FARC en 2016?",
+                "opciones": ["A. Álvaro Uribe", "B. Juan Manuel Santos", "C. Andrés Pastrana", "D. Iván Duque"],
+                "respuesta": "B. Juan Manuel Santos"
+            },
+            {
+                "pregunta": "¿En qué año se abolió definitivamente la esclavitud en Colombia?",
+                "opciones": ["A. 1821", "B. 1851", "C. 1886", "D. 1903"],
+                "respuesta": "B. 1851"
+            }
+        ]
+    },
+    "Musica": {
+        "100": [
+            {
+                "pregunta": "¿Qué instrumento musical tiene normalmente seis cuerdas y se toca con los dedos o con una púa?",
+                "opciones": ["A. Violín", "B. Guitarra", "C. Piano", "D. Flauta"],
+                "respuesta": "B. Guitarra"
+            },
+            {
+                "pregunta": "¿Cuántas notas musicales tiene la escala básica (do, re, mi...)?",
+                "opciones": ["A. 5", "B. 6", "C. 7", "D. 8"],
+                "respuesta": "C. 7"
+            },
+            {
+                "pregunta": "¿De qué país es la cantante Shakira?",
+                "opciones": ["A. Colombia", "B. México", "C. España", "D. Argentina"],
+                "respuesta": "A. Colombia"
+            }
+        ],
+        "200": [
+            {
+                "pregunta": "¿Qué banda británica lanzó la canción 'Hey Jude'?",
+                "opciones": ["A. The Rolling Stones", "B. Queen", "C. The Beatles", "D. Led Zeppelin"],
+                "respuesta": "C. The Beatles"
+            },
+            {
+                "pregunta": "¿De qué ciudad colombiana es el cantante J Balvin?",
+                "opciones": ["A. Bogotá", "B. Medellín", "C. Cali", "D. Cartagena"],
+                "respuesta": "B. Medellín"
+            },
+            {
+                "pregunta": "¿Qué artista es conocido como el 'Rey del Pop'?",
+                "opciones": ["A. Elvis Presley", "B. Prince", "C. Justin Timberlake", "D. Michael Jackson"],
+                "respuesta": "D. Michael Jackson"
+            }
+        ],
+        "300": [
+            {
+                "pregunta": "¿Qué género musical nació en Jamaica y fue popularizado por Bob Marley?",
+                "opciones": ["A. Reggae", "B. Salsa", "C. Jazz", "D. Blues"],
+                "respuesta": "A. Reggae"
+            },
+            {
+                "pregunta": "¿Qué cantante colombiano grabó 'La Bicicleta' junto a Shakira?",
+                "opciones": ["A. Juanes", "B. Carlos Vives", "C. Maluma", "D. Fonseca"],
+                "respuesta": "B. Carlos Vives"
+            },
+            {
+                "pregunta": "¿Qué instrumento de viento es característico de la cumbia colombiana?",
+                "opciones": ["A. Saxofón", "B. Trompeta", "C. Gaita", "D. Clarinete"],
+                "respuesta": "C. Gaita"
+            }
+        ],
+        "400": [
+            {
+                "pregunta": "¿Quién compuso la Novena Sinfonía, que incluye la 'Oda a la Alegría'?",
+                "opciones": ["A. Mozart", "B. Beethoven", "C. Bach", "D. Chopin"],
+                "respuesta": "B. Beethoven"
+            },
+            {
+                "pregunta": "¿Qué banda lanzó el álbum 'The Dark Side of the Moon'?",
+                "opciones": ["A. Pink Floyd", "B. Queen", "C. Deep Purple", "D. The Who"],
+                "respuesta": "A. Pink Floyd"
+            },
+            {
+                "pregunta": "¿Cómo se llama el festival gratuito de rock que se realiza cada año en Bogotá?",
+                "opciones": ["A. Colombia al Parque", "B. Rock al Parque", "C. Estéreo Picnic", "D. Rock en el Parque"],
+                "respuesta": "B. Rock al Parque"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿Qué ópera de Georges Bizet incluye la famosa 'Habanera'?",
+                "opciones": ["A. La Traviata", "B. Aida", "C. Carmen", "D. Tosca"],
+                "respuesta": "C. Carmen"
+            },
+            {
+                "pregunta": "¿Qué compositor escribió 'Las cuatro estaciones'?",
+                "opciones": ["A. Vivaldi", "B. Haydn", "C. Handel", "D. Schubert"],
+                "respuesta": "A. Vivaldi"
+            },
+            {
+                "pregunta": "¿En qué año murió Michael Jackson?",
+                "opciones": ["A. 2005", "B. 2007", "C. 2009", "D. 2011"],
+                "respuesta": "C. 2009"
+            }
+        ]
+    },
+    "Deportes": {
+        "100": [
+            {
+                "pregunta": "¿Cuántos jugadores tiene en cancha un equipo de fútbol?",
+                "opciones": ["A. 9", "B. 10", "C. 11", "D. 12"],
+                "respuesta": "C. 11"
+            },
+            {
+                "pregunta": "¿Qué deporte practica Rafael Nadal?",
+                "opciones": ["A. Golf", "B. Tenis", "C. Baloncesto", "D. Natación"],
+                "respuesta": "B. Tenis"
+            },
+            {
+                "pregunta": "¿En qué deporte se anota encestando el balón en una canasta?",
+                "opciones": ["A. Baloncesto", "B. Voleibol", "C. Fútbol", "D. Béisbol"],
+                "respuesta": "A. Baloncesto"
+            }
+        ],
+        "200": [
+            {
+                "pregunta": "¿Qué país ganó el Mundial de Fútbol de 2022?",
+                "opciones": ["A. Francia", "B. Brasil", "C. Croacia", "D. Argentina"],
+                "respuesta": "D. Argentina"
+            },
+            {
+                "pregunta": "¿Qué ciclista colombiano ganó el Tour de Francia en 2019?",
+                "opciones": ["A. Nairo Quintana", "B. Egan Bernal", "C. Rigoberto Urán", "D. Miguel Ángel López"],
+                "respuesta": "B. Egan Bernal"
+            },
+            {
+                "pregunta": "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
+                "opciones": ["A. 2", "B. 3", "C. 4", "D. 5"],
+                "respuesta": "C. 4"
+            }
+        ],
+        "300": [
+            {
+                "pregunta": "¿Qué futbolista colombiano fue el goleador del Mundial de Brasil 2014?",
+                "opciones": ["A. Radamel Falcao", "B. James Rodríguez", "C. Carlos Valderrama", "D. Juan Guillermo Cuadrado"],
+                "respuesta": "B. James Rodríguez"
+            },
+            {
+                "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de 2016?",
+                "opciones": ["A. Londres", "B. Pekín", "C. Río de Janeiro", "D. Tokio"],
+                "respuesta": "C. Río de Janeiro"
+            },
+            {
+                "pregunta": "¿Cómo se llama el estadio donde suele jugar de local la Selección Colombia de fútbol, en Barranquilla?",
+                "opciones": ["A. Estadio El Campín", "B. Estadio Metropolitano Roberto Meléndez", "C. Estadio Atanasio Girardot", "D. Estadio Pascual Guerrero"],
+                "respuesta": "B. Estadio Metropolitano Roberto Meléndez"
+            }
+        ],
+        "400": [
+            {
+                "pregunta": "¿En qué año ganó Colombia su única Copa América?",
+                "opciones": ["A. 1993", "B. 1997", "C. 2001", "D. 2004"],
+                "respuesta": "C. 2001"
+            },
+            {
+                "pregunta": "¿Qué ciclista colombiano ganó el Giro de Italia en 2014?",
+                "opciones": ["A. Nairo Quintana", "B. Egan Bernal", "C. Fabio Parra", "D. Santiago Botero"],
+                "respuesta": "A. Nairo Quintana"
+            },
+            {
+                "pregunta": "¿Qué deportista colombiana es campeona olímpica de BMX en Londres 2012 y Río 2016?",
+                "opciones": ["A. Caterine Ibargüen", "B. María Isabel Urrutia", "C. Mariana Pajón", "D. Yuberjen Martínez"],
+                "respuesta": "C. Mariana Pajón"
+            }
+        ],
+        "500": [
+            {
+                "pregunta": "¿En qué país se celebró el primer Mundial de Fútbol, en 1930?",
+                "opciones": ["A. Brasil", "B. Italia", "C. Uruguay", "D. Francia"],
+                "respuesta": "C. Uruguay"
+            },
+            {
+                "pregunta": "¿Cuántos Mundiales de fútbol ha ganado Brasil?",
+                "opciones": ["A. 4", "B. 5", "C. 6", "D. 3"],
+                "respuesta": "B. 5"
+            },
+            {
+                "pregunta": "¿Cuál es la distancia oficial de una maratón?",
+                "opciones": ["A. 21,097 km", "B. 35 km", "C. 50 km", "D. 42,195 km"],
+                "respuesta": "D. 42,195 km"
             }
         ]
     }

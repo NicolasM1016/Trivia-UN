@@ -33,6 +33,18 @@ def hacer_pregunta(item, puntos):
     return 0
 
 
+def guardar_puntaje(modo, puntaje):
+    """Pide el nombre del jugador y guarda 'nombre;modo;puntaje' en archivo_puntajes."""
+    nombre = input("\nEscribe tu nombre para guardar tu puntaje: ").strip()
+    if not nombre:
+        nombre = "Anónimo"
+    nombre = nombre.replace(";", ",")
+
+    with open(archivo_puntajes, "a", encoding="utf-8") as archivo:
+        archivo.write(f"{nombre};{modo};{puntaje}\n")
+    print("Puntaje guardado.")
+
+
 # ---------------------------------------------------------------------------
 # Modo: Quién quiere ser millonario universitario (a medias)
 # ---------------------------------------------------------------------------
@@ -95,7 +107,7 @@ def millonario(preguntas):
 
     print(f"\nPuntaje final: {acumulado}")
     # TODO: decidir qué pasa al fallar (¿se pierde todo o se conserva lo acumulado?)
-    # TODO: guardar el puntaje en archivo_puntajes
+    guardar_puntaje("Millonario", acumulado)
     return acumulado
 
 
@@ -212,16 +224,35 @@ def trivia_categorias():
     
     mostrar_matriz(categorias_elegidas, usadas)
     print(f"\nPuntaje final: {puntaje_total} puntos")
+    guardar_puntaje("Categorías", puntaje_total)
 
 # ---------------------------------------------------------------------------
 # Menú
 # ---------------------------------------------------------------------------
 
 def ver_puntajes():
-    # TODO: leer y mostrar los puntajes guardados en archivo_puntajes
-    print("Ver puntajes")
-    print("Ahí va")
+    registros = []
+    try:
+        with open(archivo_puntajes, "r", encoding="utf-8") as archivo:
+            for linea in archivo:
+                partes = linea.strip().split(";")
+                if len(partes) == 3 and partes[2].isdigit():
+                    registros.append((partes[0], partes[1], int(partes[2])))
+    except FileNotFoundError:
+        pass
 
+    if not registros:
+        print("\nAún no hay puntajes guardados. ¡Juega una partida primero!")
+        return
+
+    registros.sort(key=lambda registro: registro[2], reverse=True)
+
+    print("\n" + "=" * 45)
+    print("          MEJORES PUNTAJES")
+    print("=" * 45)
+    print(f"{'#':<4}{'Jugador':<18}{'Modo':<14}{'Puntos':>7}")
+    for i, (nombre, modo, puntos) in enumerate(registros[:10], start=1):
+        print(f"{i:<4}{nombre:<18}{modo:<14}{puntos:>7}")
 
 def mostrar_menu():
     print("\n" + "=" * 25 + "\n")
