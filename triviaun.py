@@ -199,6 +199,7 @@ def seleccionar_categorias(datos_preguntas):
     print("1. Tú seleccionas las categorías")
     print("2. Selección aleatoria de categorías")
 
+    #Selección aleatoria o manual de categorías
     while True:
         modo_seleccion = input("\nElige una opción (1 o 2): ")
         if modo_seleccion in ("1", "2"):
@@ -209,29 +210,40 @@ def seleccionar_categorias(datos_preguntas):
         seleccionadas = random.sample(categorias_disponibles, k=5)
         print(f"\nCategorías elegidas al azar: {', '.join(seleccionadas)}")
         return seleccionadas
-
+    
+    #Selección manual de categorías
+    
     print("\nCategorias disponibles:\n")
     for i, categoria in enumerate(categorias_disponibles, start=1):
         print(f"{i}. {categoria}")
         
     print("\nEscribe los números de 5 categorías que deseas seleccionar, separados por comas (por ejemplo: 1,3,5):")
     
-    entrada = input("\nTu selección: ").strip()
-    
-    if len(entrada.split(',')) > 5:
-        print("\nHas ingresado más de 5 categorías. Se seleccionarán solo las primeras 5.")
-        entrada = ",".join(entrada.split(",")[:5])
+    #Si la entrada es inválida, se vuelve a pedir hasta que sea correcta
+    while True:
+        entrada = input("\nTu selección: ").strip()
+        seleccionadas = []
+        valido = True
 
-    seleccionadas = []    
-    for num in entrada.split(","):
-        indice = int(num) - 1
-        category = categorias_disponibles[indice]
-        if category not in seleccionadas:
-            seleccionadas.append(category)
+        #Si no es un número o no está en el rango de las categorías disponibles(1-8), se marca como inválido
+        for num in entrada.split(","):
+            num = num.strip()
+            if not num.isdigit() or not (1 <= int(num) <= len(categorias_disponibles)):
+                valido = False
+                break
+            cat = categorias_disponibles[int(num) - 1]
+            if cat not in seleccionadas:
+                seleccionadas.append(cat)
+
+        #Si cumple rompe el ciclo y continua con normalidad
+        if valido and len(seleccionadas) == 5:
+            break
+        print("Entrada inválida. Asegúrate de ingresar 5 números distintos dentro del rango.")
 
     print(f"\nCategorías seleccionadas: {', '.join(seleccionadas)}")
     return seleccionadas
 
+#Muestra la matriz de categorías y puntajes, indicando cuáles ya fueron respondidas
 def mostrar_matriz(categorias, usadas):
     niveles = ["100", "200", "300", "400", "500"]
     print()
@@ -250,7 +262,41 @@ def mostrar_matriz(categorias, usadas):
                 texto = nivel
             print(f"{texto:<18}", end="")
         print()
+
+#Permite al jugador elegir la pregunta a responder segun la categoría y el puntaje, verificando que no haya sido respondida previamente
+def elegir_casilla(categorias_elegidas, niveles, usadas):
+    
+    while True:
+        print("\nCategorías:")
+        for i, categoria in enumerate(categorias_elegidas, start=1):
+            print(f"  {i}. {categoria}")
+            
+        selec_cat = input("Elige categoría (número, nombre o 'salir' para terminar): ").strip()
+        if selec_cat.lower() == "salir":
+            return None
         
+        busqueda = selec_cat.strip().lower()
+        if selec_cat.isdigit() and 1 <= int(selec_cat) <= len(categorias_elegidas):
+            categoria_sel = categorias_elegidas[int(selec_cat) - 1]
+        else:
+            categoria_sel = next((cat for cat in categorias_elegidas if cat.lower() == busqueda), None)
+            
+        if categoria_sel is None:
+            print("Categoría inválida. Intenta de nuevo.")
+            continue
+        
+        ptj_sel = input("Elige puntaje (100, 200, 300, 400, 500): ").strip()
+        if ptj_sel not in niveles:
+            print("Puntaje inválido. Intenta de nuevo.")
+            continue
+        
+        if (categoria_sel, ptj_sel) in usadas:
+            print("Esa pregunta ya fue respondida. Elige otra.")
+            continue
+        
+        return categoria_sel, ptj_sel
+
+#Parte principal del modo de trivia por categorías, donde se seleccionan las categorías y se juega hasta que todas las preguntas sean respondidas o el jugador decida salir
 def trivia_categorias():
     print("\n\n" + "_" * 25 + "\n")
     print("  Trivia de categorías")
@@ -268,39 +314,19 @@ def trivia_categorias():
         mostrar_matriz(categorias_elegidas, usadas)
         print(f"\nPuntaje actual: {puntaje_total} puntos")
         
-        print("\nCategorías:")
-        for i, categoria in enumerate(categorias_elegidas, start=1):
-            print(f"  {i}. {categoria}")
-            
-        selec_cat = input("Elige categoría (número, nombre o 'salir' para terminar): ").strip()
-        
-        if selec_cat.lower() == "salir":
+        seleccion = elegir_casilla(categorias_elegidas, niveles, usadas)
+        if seleccion is None:
             break
-        if selec_cat.isdigit() and 1 <= int(selec_cat) <= len(categorias_elegidas):
-            categoria_sel = categorias_elegidas[int(selec_cat) - 1]
-        elif selec_cat in categorias_elegidas:
-            categoria_sel = selec_cat
-        else:
-            print("Categoría inválida. Intenta de nuevo.")
-            continue
         
-        ptj_sel = input("Elige puntaje (100, 200, 300, 400, 500): ").strip()
-        if ptj_sel not in niveles:
-            print("Puntaje inválido. Intenta de nuevo.")
-            continue
-        
-        if (categoria_sel, ptj_sel) in usadas:
-            print("Esa pregunta ya fue respondida. Elige otra.")
-            continue
-        
+        categoria_sel, ptj_sel = seleccion
         preguntss = preguntas.get(categoria_sel, {}).get(ptj_sel, [])
-
         item = random.choice(preguntss)
         usadas.add((categoria_sel, ptj_sel))
         puntaje_total += hacer_pregunta(item, int(ptj_sel))
     
     mostrar_matriz(categorias_elegidas, usadas)
     print(f"\nPuntaje final: {puntaje_total} puntos")
+    print("\nHas terminado la trivia de categorías. ¡Gracias por jugar!")
     guardar_puntaje("Categorías", puntaje_total)
 
 # ---------------------------------------------------------------------------
